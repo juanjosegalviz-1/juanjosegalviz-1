@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="288" viewBox="0 0 1200 288">
+  <title>Juan José Galviz — Full-stack developer</title>
+  <defs>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#baffea" stroke-opacity=".09"/>
+    </pattern>
+    <linearGradient id="ink">
+      <stop stop-color="#11171c"/>
+      <stop offset=".56" stop-color="#11191e"/>
+      <stop offset="1" stop-color="#103536"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#62f6c1" stop-opacity="0"/>
+      <stop offset=".45" stop-color="#62f6c1"/>
+      <stop offset="1" stop-color="#79cbd9"/>
+    </linearGradient>
+    <path id="ridge" d="M620 246C773 246 778 33 909 98S1050 250 1240 16" fill="none" stroke="url(#line)" stroke-width="1.6"/>
+    <g id="range">
+      <use xlink:href="#ridge"/>
+      <use xlink:href="#ridge" transform="translate(2 9)"/>
+      <use xlink:href="#ridge" transform="translate(4 18)"/>
+      <use xlink:href="#ridge" transform="translate(6 27)"/>
+      <use xlink:href="#ridge" transform="translate(8 36)"/>
+    </g>
+    <clipPath id="frame"><rect width="1200" height="288" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="288" fill="url(#ink)"/>
+    <rect width="1200" height="288" fill="url(#grid)"/>
+    <g opacity=".54">
+      <use xlink:href="#range" transform="translate(-30 -135)" opacity=".28"/>
+      <use xlink:href="#range" transform="translate(-20 -90)" opacity=".52"/>
+      <use xlink:href="#range" transform="translate(-10 -45)" opacity=".75"/>
+      <use xlink:href="#range"/>
+      <use xlink:href="#range" transform="translate(10 45)" opacity=".75"/>
+      <use xlink:href="#range" transform="translate(20 90)" opacity=".52"/>
+      <use xlink:href="#range" transform="translate(30 135)" opacity=".28"/>
+    </g>
+    <use xlink:href="#ridge"/>
+    <circle cx="909" cy="98" r="8" stroke="#122124" stroke-width="4" fill="#78ffce"/>
+    <g transform="translate(65 49)" fill="none" stroke="#72f9c4" stroke-width="9">
+      <path d="M10 5H37V32L28 41H10L3 34V26M90 5H62L53 14V33L61 41H87V24H72"/>
+    </g>
+    <text x="60" y="177" font-family="Arial,Helvetica,sans-serif" font-size="78" font-weight="700" letter-spacing="-3" fill="#f3faf8">Juan José Galviz</text>
+    <text x="65" y="235" font-family="Consolas,'Liberation Mono',monospace" font-size="27" letter-spacing="3" fill="#72f9c4">FULL-STACK DEVELOPER</text>
+  </g>
+</svg>
